@@ -1,0 +1,87 @@
+## Interface: 120000
+## Title: AIOS_UI
+## Notes: Advanced UI Module for AIOS
+## Author: Poorkingz
+## Dependencies: AIOS
+## LoadOnDemand: 0
+
+# ==================================================
+# Bootstrap (service access, guards)
+# ==================================================
+Core/Bootstrap.lua
+
+# ==================================================
+# UI State (reactive state system)
+# ==================================================
+Core/Modules/State/State.lua
+Core/Modules/State/Init.lua
+
+# ==================================================
+# Passive Frame Extensions
+# ==================================================
+Core/Modules/Frames/Extensions/Panel/Panel.lua
+Core/Modules/Frames/Extensions/Window/Window.lua
+Core/Modules/Frames/Extensions/Window/State.lua
+Core/Modules/Frames/Extensions/Window/Init.lua
+
+# ==================================================
+# Widget Implementations
+# ==================================================
+Core/Modules/Frames/Widgets/Button/Button.lua
+
+
+Core/Modules/Frames/Widgets/Slider/Slider.lua
+Core/Modules/Frames/Widgets/Slider/Init.lua
+
+Core/Modules/Frames/Widgets/Dropdown/State.lua
+Core/Modules/Frames/Widgets/Dropdown/Visual.lua
+Core/Modules/Frames/Widgets/Dropdown/Dropdown.lua
+Core/Modules/Frames/Widgets/Dropdown/Init.lua
+
+Core/Modules/Frames/Widgets/Checkbox/Checkbox.lua
+Core/Modules/Frames/Widgets/Checkbox/Init.lua
+
+Core/Modules/Frames/Widgets/Toggle/Toggle.lua
+Core/Modules/Frames/Widgets/Toggle/Init.lua
+
+Core/Modules/Frames/Widgets/Label/Label.lua
+Core/Modules/Frames/Widgets/Label/Init.lua
+
+Core/Modules/Frames/Widgets/EditBox/EditBox.lua
+Core/Modules/Frames/Widgets/EditBox/Init.lua
+
+Core/Modules/Frames/Widgets/ProgressBar/ProgressBar.lua
+Core/Modules/Frames/Widgets/ProgressBar/Init.lua
+
+Core/Modules/Frames/Widgets/RadioGroup/RadioGroup.lua
+Core/Modules/Frames/Widgets/RadioGroup/Init.lua
+
+Core/Modules/Frames/Widgets/Divider/Divider.lua
+Core/Modules/Frames/Widgets/Divider/Init.lua
+
+Core/Modules/Frames/Widgets/SectionHeader/SectionHeader.lua
+Core/Modules/Frames/Widgets/SectionHeader/Init.lua
+
+# ==================================================
+# Layout Systems
+# ==================================================
+Core/Modules/Frames/Layouts/Grid/Grid.lua
+Core/Modules/Frames/Layouts/Grid/Init.lua
+
+Core/Modules/Frames/Layouts/BaseLayout/BaseLayout.lua
+Core/Modules/Frames/Layouts/BaseLayout/Init.lua
+
+Core/Modules/Frames/Layouts/Flex/Flex.lua
+Core/Modules/Frames/Layouts/Flex/Init.lua
+
+Core/Modules/Frames/Layouts/Stack/Stack.lua
+Core/Modules/Frames/Layouts/Stack/Init.lua
+
+Core/Modules/Frames/Widgets/Button/Init.lua
+
+# ==================================================
+# Frames Bridge (UI::Frames service)
+# ==================================================
+Core/Modules/Frames/Init.lua
+
+
